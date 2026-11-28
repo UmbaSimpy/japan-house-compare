@@ -6,13 +6,6 @@
   "phase": "第5期6次",
   "stock": 2
  },
- "kawasaki:b:神奈川県川崎市川崎区塩浜1:7": {
-  "priceMin": 4200,
-  "priceMax": 4200,
-  "units": 1,
-  "phase": null,
-  "stock": 1
- },
  "67731552": {
   "priceMin": null,
   "priceMax": null,
@@ -26,13 +19,6 @@
   "units": 35,
   "phase": "先着順",
   "stock": 35
- },
- "67732364": {
-  "priceMin": null,
-  "priceMax": null,
-  "units": 4,
-  "phase": "第1期2次",
-  "stock": 4
  },
  "67732826": {
   "priceMin": null,
@@ -62,19 +48,19 @@
   "phase": "先着順",
   "stock": 15
  },
- "67730383": {
-  "priceMin": 4198,
-  "priceMax": 4198,
-  "units": 1,
-  "phase": "先着順",
-  "stock": 1
- },
  "67731943": {
   "priceMin": 5898,
   "priceMax": 7298,
   "units": 15,
   "phase": "第3期8次",
   "stock": 15
+ },
+ "67730383": {
+  "priceMin": 4198,
+  "priceMax": 4198,
+  "units": 1,
+  "phase": "先着順",
+  "stock": 1
  },
  "mihama:b:千葉県千葉市美浜区若葉3:38": {
   "priceMin": 6950,
@@ -104,6 +90,13 @@
   "phase": "第1期1次",
   "stock": null
  },
+ "67732575": {
+  "priceMin": 5950,
+  "priceMax": 10930,
+  "units": 14,
+  "phase": "先着順",
+  "stock": 14
+ },
  "67728905": {
   "priceMin": 4510,
   "priceMax": 19620,
@@ -118,13 +111,6 @@
   "phase": null,
   "stock": 1
  },
- "67732575": {
-  "priceMin": 8550,
-  "priceMax": 13000,
-  "units": null,
-  "phase": "第3期2次",
-  "stock": null
- },
  "67729827": {
   "priceMin": 4100,
   "priceMax": 6290,
@@ -138,13 +124,6 @@
   "units": null,
   "phase": null,
   "stock": null
- },
- "67723770": {
-  "priceMin": 4890,
-  "priceMax": 5990,
-  "units": 14,
-  "phase": "先着順",
-  "stock": 14
  },
  "67734369": {
   "priceMin": null,
@@ -173,6 +152,13 @@
   "units": 2,
   "phase": "第2期",
   "stock": 2
+ },
+ "67723770": {
+  "priceMin": 4890,
+  "priceMax": 5990,
+  "units": 14,
+  "phase": "先着順",
+  "stock": 14
  },
  "67727525": {
   "priceMin": null,
@@ -223,12 +209,12 @@
   "phase": "第3期6次",
   "stock": 3
  },
- "67729867": {
-  "priceMin": 3898,
-  "priceMax": 4788,
-  "units": 5,
-  "phase": "先着順",
-  "stock": 5
+ "67732364": {
+  "priceMin": 3690,
+  "priceMax": 5490,
+  "units": 4,
+  "phase": "第1期2次",
+  "stock": 4
  },
  "67737352": {
   "priceMin": null,
@@ -265,12 +251,12 @@
   "phase": "第3期",
   "stock": 3
  },
- "67735763": {
-  "priceMin": 6498,
-  "priceMax": 8598,
-  "units": 3,
-  "phase": "第2期1次",
-  "stock": 3
+ "67729867": {
+  "priceMin": 3748,
+  "priceMax": 6098,
+  "units": 19,
+  "phase": "先着順",
+  "stock": 19
  },
  "67725532": {
   "priceMin": 8800,
@@ -284,7 +270,7 @@
   "priceMax": 8998,
   "units": null,
   "phase": "第2期",
-  "stock": null
+  "stock": 11
  },
  "67731156": {
   "priceMin": 6810,
@@ -301,11 +287,11 @@
   "stock": 6
  },
  "67732379": {
-  "priceMin": 9068,
-  "priceMax": 9068,
-  "units": 1,
+  "priceMin": 5858,
+  "priceMax": 11980,
+  "units": 11,
   "phase": "先着順",
-  "stock": 1
+  "stock": 11
  },
  "67735723": {
   "priceMin": null,
@@ -328,6 +314,13 @@
   "phase": "第1期3次",
   "stock": null
  },
+ "67735763": {
+  "priceMin": 6498,
+  "priceMax": 8598,
+  "units": 3,
+  "phase": "第2期1次",
+  "stock": 3
+ },
  "67737063": {
   "priceMin": null,
   "priceMax": null,
@@ -341,13 +334,6 @@
   "units": 3,
   "phase": "第1期2次",
   "stock": 3
- },
- "adachi:b:東京都足立区梅田2:8": {
-  "priceMin": 6060,
-  "priceMax": 6060,
-  "units": 1,
-  "phase": null,
-  "stock": 1
  },
  "67733751": {
   "priceMin": 4578,
@@ -369,6 +355,13 @@
   "units": 7,
   "phase": "先着順",
   "stock": 7
+ },
+ "adachi:b:東京都足立区梅田2:8": {
+  "priceMin": 6060,
+  "priceMax": 6060,
+  "units": 1,
+  "phase": null,
+  "stock": 1
  },
  "67733512": {
   "priceMin": 5988,
