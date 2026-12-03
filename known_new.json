@@ -69,12 +69,26 @@
   "phase": "先着順",
   "stock": 30
  },
+ "67731943": {
+  "priceMin": 6648,
+  "priceMax": 7248,
+  "units": 2,
+  "phase": "第3期9次",
+  "stock": 2
+ },
  "chibachuo:b:千葉市中央区問屋町 交通 JR内房線/本千葉 徒歩12:14": {
   "priceMin": 3498,
   "priceMax": 3498,
   "units": 1,
   "phase": null,
   "stock": 1
+ },
+ "67728905": {
+  "priceMin": 4510,
+  "priceMax": 19620,
+  "units": 7,
+  "phase": "先着順",
+  "stock": 7
  },
  "67735100": {
   "priceMin": null,
@@ -89,20 +103,6 @@
   "units": 14,
   "phase": "先着順",
   "stock": 14
- },
- "67728905": {
-  "priceMin": 4510,
-  "priceMax": 19620,
-  "units": 7,
-  "phase": "先着順",
-  "stock": 7
- },
- "67731943": {
-  "priceMin": 5898,
-  "priceMax": 7298,
-  "units": 15,
-  "phase": "第3期8次",
-  "stock": 15
  },
  "arakawa:b:荒川区西日暮里3:7": {
   "priceMin": 12300,
@@ -233,9 +233,9 @@
  "67733954": {
   "priceMin": 7998,
   "priceMax": 9898,
-  "units": 6,
+  "units": 5,
   "phase": "第1期5次",
-  "stock": 6
+  "stock": 5
  },
  "67734877": {
   "priceMin": null,
@@ -424,13 +424,6 @@
   "priceMax": 2950,
   "units": 1,
   "phase": "第5期1次",
-  "stock": 1
- },
- "adachi:b:東京都足立区綾瀬5:9": {
-  "priceMin": 7280,
-  "priceMax": 7280,
-  "units": 1,
-  "phase": null,
   "stock": 1
  },
  "67733751": {
