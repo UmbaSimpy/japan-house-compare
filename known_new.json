@@ -1,4 +1,11 @@
 {
+ "67728905": {
+  "priceMin": 4510,
+  "priceMax": 19620,
+  "units": 7,
+  "phase": "先着順",
+  "stock": 7
+ },
  "67730758": {
   "priceMin": 4648,
   "priceMax": 6158,
@@ -76,13 +83,6 @@
   "phase": null,
   "stock": 1
  },
- "67728905": {
-  "priceMin": 4510,
-  "priceMax": 19620,
-  "units": 7,
-  "phase": "先着順",
-  "stock": 7
- },
  "67735100": {
   "priceMin": null,
   "priceMax": null,
@@ -111,6 +111,20 @@
   "phase": null,
   "stock": 1
  },
+ "67734870": {
+  "priceMin": 9398,
+  "priceMax": 11098,
+  "units": 8,
+  "phase": "先着順",
+  "stock": 8
+ },
+ "67729867": {
+  "priceMin": 3748,
+  "priceMax": 5998,
+  "units": 20,
+  "phase": "先着順",
+  "stock": 20
+ },
  "67734368": {
   "priceMin": null,
   "priceMax": null,
@@ -125,13 +139,6 @@
   "phase": "先着順",
   "stock": 24
  },
- "67723770": {
-  "priceMin": 4890,
-  "priceMax": 5690,
-  "units": 13,
-  "phase": "先着順",
-  "stock": 13
- },
  "67734369": {
   "priceMin": null,
   "priceMax": null,
@@ -145,6 +152,13 @@
   "units": null,
   "phase": null,
   "stock": null
+ },
+ "67723770": {
+  "priceMin": 4890,
+  "priceMax": 5690,
+  "units": 13,
+  "phase": "先着順",
+  "stock": 13
  },
  "67736145": {
   "priceMin": null,
@@ -188,6 +202,13 @@
   "phase": "第1期7次",
   "stock": 4
  },
+ "67728023": {
+  "priceMin": 4548,
+  "priceMax": 6908,
+  "units": null,
+  "phase": "第3期6次",
+  "stock": 3
+ },
  "arakawa:b:荒川区荒川4:9": {
   "priceMin": 8490,
   "priceMax": 8490,
@@ -208,13 +229,6 @@
   "units": null,
   "phase": null,
   "stock": null
- },
- "67728023": {
-  "priceMin": 4548,
-  "priceMax": 6908,
-  "units": null,
-  "phase": "第3期6次",
-  "stock": 3
  },
  "67732364": {
   "priceMin": 3690,
@@ -237,26 +251,12 @@
   "phase": "第1期5次",
   "stock": 5
  },
- "67734870": {
-  "priceMin": 9398,
-  "priceMax": 11098,
-  "units": 8,
-  "phase": "先着順",
-  "stock": 8
- },
  "67731312": {
   "priceMin": 7998,
   "priceMax": 9558,
   "units": 3,
   "phase": "第3期",
   "stock": 3
- },
- "67729867": {
-  "priceMin": 3748,
-  "priceMax": 5998,
-  "units": 20,
-  "phase": "先着順",
-  "stock": 20
  },
  "67734877": {
   "priceMin": 6390,
@@ -384,13 +384,6 @@
   "phase": "第2期6次",
   "stock": null
  },
- "67730678": {
-  "priceMin": 6818,
-  "priceMax": 9198,
-  "units": 5,
-  "phase": "第5期2次",
-  "stock": 5
- },
  "chibachuo:b:千葉県千葉市中央区富士見2:23": {
   "priceMin": 6500,
   "priceMax": 7198,
@@ -411,6 +404,13 @@
   "units": 1,
   "phase": null,
   "stock": 1
+ },
+ "67730678": {
+  "priceMin": 8948,
+  "priceMax": 9198,
+  "units": 4,
+  "phase": "第5期2次",
+  "stock": 4
  },
  "67733545": {
   "priceMin": 2950,
