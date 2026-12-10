@@ -97,6 +97,13 @@
   "phase": "先着順",
   "stock": 30
  },
+ "67735724": {
+  "priceMin": 4778,
+  "priceMax": 6978,
+  "units": 8,
+  "phase": "先着順",
+  "stock": 8
+ },
  "67729219": {
   "priceMin": 4498,
   "priceMax": 8998,
@@ -110,13 +117,6 @@
   "units": 1,
   "phase": null,
   "stock": 1
- },
- "67735724": {
-  "priceMin": 4698,
-  "priceMax": 6898,
-  "units": null,
-  "phase": "第1期7次",
-  "stock": 4
  },
  "67734870": {
   "priceMin": 9398,
@@ -153,6 +153,13 @@
   "phase": "第3期9次",
   "stock": 15
  },
+ "67723770": {
+  "priceMin": 4890,
+  "priceMax": 5690,
+  "units": 12,
+  "phase": "先着順",
+  "stock": 12
+ },
  "67734369": {
   "priceMin": null,
   "priceMax": null,
@@ -166,13 +173,6 @@
   "units": null,
   "phase": null,
   "stock": null
- },
- "67723770": {
-  "priceMin": 4890,
-  "priceMax": 5690,
-  "units": 12,
-  "phase": "先着順",
-  "stock": 12
  },
  "67733045": {
   "priceMin": 4890,
@@ -223,20 +223,6 @@
   "phase": null,
   "stock": null
  },
- "67734877": {
-  "priceMin": 6390,
-  "priceMax": 7140,
-  "units": 6,
-  "phase": "第1期2次",
-  "stock": 6
- },
- "67737352": {
-  "priceMin": null,
-  "priceMax": null,
-  "units": null,
-  "phase": null,
-  "stock": null
- },
  "67731312": {
   "priceMin": 7998,
   "priceMax": 9558,
@@ -251,12 +237,12 @@
   "phase": "第1期5次",
   "stock": 4
  },
- "67735763": {
-  "priceMin": 6498,
-  "priceMax": 8598,
-  "units": 3,
-  "phase": "第2期1次",
-  "stock": 3
+ "67734877": {
+  "priceMin": 6390,
+  "priceMax": 7140,
+  "units": 6,
+  "phase": "第1期2次",
+  "stock": 6
  },
  "67736149": {
   "priceMin": 4098,
@@ -285,6 +271,13 @@
   "units": 4,
   "phase": null,
   "stock": 4
+ },
+ "67737352": {
+  "priceMin": null,
+  "priceMax": null,
+  "units": null,
+  "phase": "第1期2次",
+  "stock": null
  },
  "67725532": {
   "priceMin": 8800,
@@ -321,6 +314,13 @@
   "phase": "第1期3次",
   "stock": null
  },
+ "67735763": {
+  "priceMin": 6498,
+  "priceMax": 8598,
+  "units": 3,
+  "phase": "第2期1次",
+  "stock": 3
+ },
  "67737063": {
   "priceMin": null,
   "priceMax": null,
@@ -334,13 +334,6 @@
   "units": 22,
   "phase": "先着順",
   "stock": 22
- },
- "adachi:b:東京都足立区梅田2:8": {
-  "priceMin": 6060,
-  "priceMax": 6060,
-  "units": 1,
-  "phase": null,
-  "stock": 1
  },
  "67733483": {
   "priceMin": 7480,
@@ -362,6 +355,13 @@
   "units": 20,
   "phase": "第1期2次",
   "stock": 20
+ },
+ "adachi:b:東京都足立区梅田2:8": {
+  "priceMin": 6060,
+  "priceMax": 6060,
+  "units": 1,
+  "phase": null,
+  "stock": 1
  },
  "67733512": {
   "priceMin": 5988,
