@@ -34,6 +34,13 @@
   "phase": "第2期3次",
   "stock": 6
  },
+ "67729867": {
+  "priceMin": 3748,
+  "priceMax": 5998,
+  "units": 20,
+  "phase": "先着順",
+  "stock": 20
+ },
  "67732826": {
   "priceMin": null,
   "priceMax": null,
@@ -55,12 +62,33 @@
   "phase": "第3期1次",
   "stock": null
  },
+ "67735724": {
+  "priceMin": 4498,
+  "priceMax": 6898,
+  "units": 8,
+  "phase": "先着順",
+  "stock": 8
+ },
+ "67728023": {
+  "priceMin": 4548,
+  "priceMax": 6908,
+  "units": null,
+  "phase": "第3期6次",
+  "stock": 3
+ },
  "67730183": {
   "priceMin": 6148,
   "priceMax": 7808,
   "units": null,
   "phase": "第2期3次",
   "stock": null
+ },
+ "67729219": {
+  "priceMin": 4498,
+  "priceMax": 8998,
+  "units": 15,
+  "phase": "先着順",
+  "stock": 15
  },
  "mihama:b:千葉県千葉市美浜区若葉3:38": {
   "priceMin": 6250,
@@ -97,20 +125,6 @@
   "phase": "先着順",
   "stock": 30
  },
- "67735724": {
-  "priceMin": 4778,
-  "priceMax": 6978,
-  "units": 8,
-  "phase": "先着順",
-  "stock": 8
- },
- "67729219": {
-  "priceMin": 4498,
-  "priceMax": 8998,
-  "units": 15,
-  "phase": "先着順",
-  "stock": 15
- },
  "arakawa:b:荒川区西日暮里3:7": {
   "priceMin": 12300,
   "priceMax": 12300,
@@ -124,13 +138,6 @@
   "units": 8,
   "phase": "先着順",
   "stock": 8
- },
- "67729867": {
-  "priceMin": 3748,
-  "priceMax": 5998,
-  "units": 20,
-  "phase": "先着順",
-  "stock": 20
  },
  "67734368": {
   "priceMin": null,
@@ -153,13 +160,6 @@
   "phase": "第3期9次",
   "stock": 15
  },
- "67723770": {
-  "priceMin": 4890,
-  "priceMax": 5690,
-  "units": 12,
-  "phase": "先着順",
-  "stock": 12
- },
  "67734369": {
   "priceMin": null,
   "priceMax": null,
@@ -173,6 +173,20 @@
   "units": null,
   "phase": null,
   "stock": null
+ },
+ "matsudo:b:松戸市新松戸7:7": {
+  "priceMin": 3900,
+  "priceMax": 3900,
+  "units": 1,
+  "phase": null,
+  "stock": 1
+ },
+ "67723770": {
+  "priceMin": 4890,
+  "priceMax": 5690,
+  "units": 12,
+  "phase": "先着順",
+  "stock": 12
  },
  "67733045": {
   "priceMin": 4890,
@@ -194,13 +208,6 @@
   "units": 5,
   "phase": "第3期1次",
   "stock": 5
- },
- "67728023": {
-  "priceMin": 4548,
-  "priceMax": 6908,
-  "units": null,
-  "phase": "第3期6次",
-  "stock": 3
  },
  "arakawa:b:荒川区荒川4:9": {
   "priceMin": 8490,
@@ -286,6 +293,13 @@
   "phase": "先着順",
   "stock": 17
  },
+ "67735123": {
+  "priceMin": null,
+  "priceMax": null,
+  "units": null,
+  "phase": "第1期3次",
+  "stock": null
+ },
  "67732379": {
   "priceMin": 5858,
   "priceMax": 11980,
@@ -335,6 +349,13 @@
   "phase": "先着順",
   "stock": 22
  },
+ "67733751": {
+  "priceMin": 4578,
+  "priceMax": 7138,
+  "units": 14,
+  "phase": "先着順",
+  "stock": 14
+ },
  "67733483": {
   "priceMin": 7480,
   "priceMax": 8270,
@@ -350,7 +371,7 @@
   "stock": 7
  },
  "67736145": {
-  "priceMin": 6398,
+  "priceMin": 4898,
   "priceMax": 9598,
   "units": 20,
   "phase": "第1期2次",
@@ -391,13 +412,6 @@
   "phase": null,
   "stock": 1
  },
- "67733751": {
-  "priceMin": 4578,
-  "priceMax": 7138,
-  "units": 14,
-  "phase": "先着順",
-  "stock": 14
- },
  "67733316": {
   "priceMin": null,
   "priceMax": null,
@@ -405,26 +419,12 @@
   "phase": "第2期",
   "stock": null
  },
- "matsudo:b:松戸市新松戸7:7": {
-  "priceMin": 3900,
-  "priceMax": 3900,
-  "units": 1,
-  "phase": null,
-  "stock": 1
- },
  "67733545": {
-  "priceMin": 2950,
-  "priceMax": 2950,
-  "units": 1,
-  "phase": "第5期1次",
-  "stock": 1
- },
- "67735123": {
-  "priceMin": 6498,
-  "priceMax": 9648,
-  "units": null,
-  "phase": "第1期3次",
-  "stock": null
+  "priceMin": 3090,
+  "priceMax": 4750,
+  "units": 5,
+  "phase": "先着順",
+  "stock": 5
  },
  "67730678": {
   "priceMin": 8948,
@@ -433,19 +433,19 @@
   "phase": "第5期2次",
   "stock": 4
  },
- "kawasaki:b:神奈川県川崎市川崎区榎町 交通 JR東海道本線/川崎 徒歩12:14": {
-  "priceMin": 8580,
-  "priceMax": 8580,
-  "units": 1,
-  "phase": null,
-  "stock": 1
- },
  "67734208": {
   "priceMin": 4398,
   "priceMax": 7098,
   "units": null,
   "phase": "第2期1次",
   "stock": null
+ },
+ "kawasaki:b:神奈川県川崎市川崎区榎町 交通 JR東海道本線/川崎 徒歩12:14": {
+  "priceMin": 8580,
+  "priceMax": 8580,
+  "units": 1,
+  "phase": null,
+  "stock": 1
  },
  "67735389": {
   "priceMin": 4890,
