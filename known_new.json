@@ -1,11 +1,4 @@
 {
- "67728905": {
-  "priceMin": 4510,
-  "priceMax": 19620,
-  "units": 7,
-  "phase": "先着順",
-  "stock": 7
- },
  "67730758": {
   "priceMin": 4648,
   "priceMax": 6158,
@@ -93,9 +86,9 @@
  "mihama:b:千葉県千葉市美浜区若葉3:38": {
   "priceMin": 6250,
   "priceMax": 10480,
-  "units": 7,
+  "units": 6,
   "phase": null,
-  "stock": 7
+  "stock": 6
  },
  "chibachuo:b:千葉市中央区問屋町 交通 JR内房線/本千葉 徒歩12:14": {
   "priceMin": 3498,
@@ -103,6 +96,13 @@
   "units": 1,
   "phase": null,
   "stock": 1
+ },
+ "67728905": {
+  "priceMin": 4510,
+  "priceMax": 19620,
+  "units": 7,
+  "phase": "先着順",
+  "stock": 7
  },
  "67735100": {
   "priceMin": null,
@@ -125,6 +125,13 @@
   "phase": "先着順",
   "stock": 30
  },
+ "arakawa:b:東京都荒川区西日暮里1:13": {
+  "priceMin": 13730,
+  "priceMax": 13730,
+  "units": 1,
+  "phase": null,
+  "stock": 1
+ },
  "arakawa:b:荒川区西日暮里3:7": {
   "priceMin": 12300,
   "priceMax": 12300,
@@ -132,12 +139,12 @@
   "phase": null,
   "stock": 1
  },
- "67734870": {
-  "priceMin": 9398,
-  "priceMax": 11098,
-  "units": 8,
+ "67723770": {
+  "priceMin": 4890,
+  "priceMax": 5690,
+  "units": 12,
   "phase": "先着順",
-  "stock": 8
+  "stock": 12
  },
  "67734368": {
   "priceMin": null,
@@ -159,13 +166,6 @@
   "units": 15,
   "phase": "第3期9次",
   "stock": 15
- },
- "67723770": {
-  "priceMin": 4890,
-  "priceMax": 5690,
-  "units": 12,
-  "phase": "先着順",
-  "stock": 12
  },
  "67734369": {
   "priceMin": null,
@@ -229,6 +229,13 @@
   "units": null,
   "phase": null,
   "stock": null
+ },
+ "67734870": {
+  "priceMin": 9398,
+  "priceMax": 11098,
+  "units": 8,
+  "phase": "先着順",
+  "stock": 8
  },
  "67731312": {
   "priceMin": 7998,
