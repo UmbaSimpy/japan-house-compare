@@ -49,17 +49,17 @@
   "stock": 34
  },
  "67734602": {
-  "priceMin": 4298,
-  "priceMax": 8598,
+  "priceMin": null,
+  "priceMax": null,
   "units": null,
   "phase": "第3期1次",
   "stock": null
  },
  "67735724": {
   "priceMin": 4498,
-  "priceMax": 6898,
+  "priceMax": 6978,
   "units": 8,
-  "phase": "先着順",
+  "phase": "第2期1次",
   "stock": 8
  },
  "67728023": {
@@ -90,19 +90,26 @@
   "phase": null,
   "stock": 6
  },
+ "67728905": {
+  "priceMin": 5960,
+  "priceMax": 19620,
+  "units": 6,
+  "phase": "先着順",
+  "stock": 6
+ },
+ "67735763": {
+  "priceMin": 6498,
+  "priceMax": 8598,
+  "units": 3,
+  "phase": "第2期1次",
+  "stock": 3
+ },
  "chibachuo:b:千葉市中央区問屋町 交通 JR内房線/本千葉 徒歩12:14": {
   "priceMin": 3498,
   "priceMax": 3498,
   "units": 1,
   "phase": null,
   "stock": 1
- },
- "67728905": {
-  "priceMin": 4510,
-  "priceMax": 19620,
-  "units": 7,
-  "phase": "先着順",
-  "stock": 7
  },
  "67735100": {
   "priceMin": null,
@@ -132,6 +139,13 @@
   "phase": null,
   "stock": 1
  },
+ "67731943": {
+  "priceMin": 5898,
+  "priceMax": 7298,
+  "units": 15,
+  "phase": "第3期9次",
+  "stock": 15
+ },
  "arakawa:b:荒川区西日暮里3:7": {
   "priceMin": 12300,
   "priceMax": 12300,
@@ -159,13 +173,6 @@
   "units": 24,
   "phase": "先着順",
   "stock": 24
- },
- "67731943": {
-  "priceMin": 5898,
-  "priceMax": 7298,
-  "units": 15,
-  "phase": "第3期9次",
-  "stock": 15
  },
  "67734369": {
   "priceMin": null,
@@ -247,9 +254,9 @@
  "67733954": {
   "priceMin": 7998,
   "priceMax": 9898,
-  "units": 4,
+  "units": 6,
   "phase": "第1期5次",
-  "stock": 4
+  "stock": 6
  },
  "67734877": {
   "priceMin": 6390,
@@ -271,13 +278,6 @@
   "units": 12,
   "phase": "先着順",
   "stock": 12
- },
- "67734543": {
-  "priceMin": 3698,
-  "priceMax": 6498,
-  "units": 6,
-  "phase": "第1期4次",
-  "stock": 6
  },
  "67732364": {
   "priceMin": 3690,
@@ -335,13 +335,6 @@
   "phase": "第1期3次",
   "stock": null
  },
- "67735763": {
-  "priceMin": 6498,
-  "priceMax": 8598,
-  "units": 3,
-  "phase": "第2期1次",
-  "stock": 3
- },
  "67737063": {
   "priceMin": null,
   "priceMax": null,
@@ -362,6 +355,20 @@
   "units": 14,
   "phase": "先着順",
   "stock": 14
+ },
+ "chibachuo:更新エクセレントシテイ蘇我ステーシヨンマークス": {
+  "priceMin": 3698,
+  "priceMax": 3698,
+  "units": 1,
+  "phase": null,
+  "stock": 1
+ },
+ "chibachuo:b:千葉県千葉市中央区富士見2:23": {
+  "priceMin": 5980,
+  "priceMax": 9980,
+  "units": 5,
+  "phase": null,
+  "stock": 5
  },
  "67733483": {
   "priceMin": 7480,
@@ -405,13 +412,6 @@
   "phase": "第2期6次",
   "stock": null
  },
- "chibachuo:b:千葉県千葉市中央区富士見2:23": {
-  "priceMin": 5980,
-  "priceMax": 7198,
-  "units": 4,
-  "phase": null,
-  "stock": 4
- },
  "chibachuo:b:千葉市中央区新宿1:13": {
   "priceMin": 3990,
   "priceMax": 3990,
@@ -426,19 +426,19 @@
   "phase": "第2期",
   "stock": null
  },
- "67733545": {
-  "priceMin": 3090,
-  "priceMax": 4750,
-  "units": 5,
-  "phase": "先着順",
-  "stock": 5
- },
  "67730678": {
   "priceMin": 8948,
   "priceMax": 9198,
   "units": 4,
   "phase": "第5期2次",
   "stock": 4
+ },
+ "67733545": {
+  "priceMin": 3090,
+  "priceMax": 4750,
+  "units": 5,
+  "phase": "先着順",
+  "stock": 5
  },
  "67734208": {
   "priceMin": 4398,
