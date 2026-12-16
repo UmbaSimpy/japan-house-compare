@@ -32906,6 +32906,10 @@
    [
     "2026-11-23",
     4190
+   ],
+   [
+    "2026-12-16",
+    4090
    ]
   ],
   "lastSeen": "2026-12-16"
@@ -49916,44 +49920,6 @@
   ],
   "lastSeen": "2026-12-16"
  },
- "22252661": {
-  "detail": {
-   "mgmtFee": 11100,
-   "repairFund": 19410,
-   "totalUnits": 118,
-   "floor": 1,
-   "bldgFloors": 8,
-   "structure": "RC",
-   "facing": "南東",
-   "parking": "onsite",
-   "parkingFee": 5300,
-   "parkingText": "敷地内(5300円~6500円/月)",
-   "renovation": true,
-   "renoNote": "2026年4月完了 水回り設備交換:キッチン・トイレ 内装リフォーム:床 その他:ハウスクリーニング...",
-   "landRights": "owned",
-   "builder": "株式会社松村組",
-   "balconyM2": 15.39,
-   "access": [
-    "JR外房線「土気」歩7分",
-    "JR東金線「大網」歩61分",
-    "JR外房線「大網」歩61分"
-   ]
-  },
-  "area": "midori",
-  "firstSeen": "2026-11-24",
-  "seeded": false,
-  "priceHistory": [
-   [
-    "2026-11-24",
-    1750
-   ],
-   [
-    "2026-11-28",
-    1699
-   ]
-  ],
-  "lastSeen": "2026-12-16"
- },
  "22254788": {
   "detail": {
    "mgmtFee": 10600,
@@ -53655,40 +53621,6 @@
    [
     "2026-11-28",
     6280
-   ]
-  ],
-  "lastSeen": "2026-12-16"
- },
- "21931951": {
-  "detail": {
-   "mgmtFee": 19193,
-   "repairFund": 20580,
-   "totalUnits": 274,
-   "floor": 8,
-   "bldgFloors": 20,
-   "structure": "RC",
-   "facing": "東",
-   "parking": "onsite",
-   "parkingFee": 10000,
-   "parkingText": "敷地内(1万円~1万8000円/月)",
-   "renovation": true,
-   "renoNote": "2026年9月完了 内装リフォーム:壁 その他:ハウスクリーニング等",
-   "landRights": "owned",
-   "builder": null,
-   "balconyM2": 16.34,
-   "access": [
-    "東武伊勢崎線「西新井」歩5分",
-    "東武大師線「大師前」歩12分",
-    "東武伊勢崎線「梅島」歩18分"
-   ]
-  },
-  "area": "adachi",
-  "firstSeen": "2026-11-28",
-  "seeded": false,
-  "priceHistory": [
-   [
-    "2026-11-28",
-    11580
    ]
   ],
   "lastSeen": "2026-12-16"
@@ -58220,6 +58152,10 @@
    [
     "2026-12-04",
     2490
+   ],
+   [
+    "2026-12-16",
+    2390
    ]
   ],
   "lastSeen": "2026-12-16"
@@ -64548,40 +64484,6 @@
    [
     "2026-12-09",
     2150
-   ]
-  ],
-  "lastSeen": "2026-12-16"
- },
- "21962270": {
-  "detail": {
-   "mgmtFee": 19400,
-   "repairFund": 38390,
-   "totalUnits": 20,
-   "floor": 2,
-   "bldgFloors": 5,
-   "structure": "RC",
-   "facing": "南西",
-   "parking": "other",
-   "parkingFee": 13000,
-   "parkingText": "専用使用権付駐車場(1万3000円/月)",
-   "renovation": false,
-   "renoNote": null,
-   "landRights": "owned",
-   "builder": null,
-   "balconyM2": 30.23,
-   "access": [
-    "京成本線「京成大久保」歩7分",
-    "京成本線「実籾」歩24分",
-    "JR総武線「津田沼」バス8分ネイシア津田沼歩4分"
-   ]
-  },
-  "area": "narashino",
-  "firstSeen": "2026-12-09",
-  "seeded": false,
-  "priceHistory": [
-   [
-    "2026-12-09",
-    2580
    ]
   ],
   "lastSeen": "2026-12-16"
@@ -71583,6 +71485,376 @@
    [
     "2026-12-16",
     4097
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22429110": {
+  "detail": {
+   "mgmtFee": 7850,
+   "repairFund": 11900,
+   "totalUnits": 30,
+   "floor": 1,
+   "bldgFloors": 5,
+   "structure": "RC",
+   "facing": "南東",
+   "parking": "onsite",
+   "parkingFee": 3000,
+   "parkingText": "敷地内(3000円~4000円/月)",
+   "renovation": true,
+   "renoNote": "2026年3月完了 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床 その他:建具/洗面所",
+   "landRights": "owned",
+   "builder": "安藤建設(株)",
+   "balconyM2": 16.85,
+   "access": [
+    "成田スカイアクセス「千葉ニュータウン中央」歩14分",
+    "北総線「小室」歩52分",
+    "JR成田線「木下」歩74分"
+   ]
+  },
+  "area": "inzai",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    2390
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22409563": {
+  "detail": {
+   "mgmtFee": 16580,
+   "repairFund": 15060,
+   "totalUnits": 62,
+   "floor": 6,
+   "bldgFloors": 6,
+   "structure": "RC",
+   "facing": "南西",
+   "parking": "onsite",
+   "parkingFee": 6000,
+   "parkingText": "敷地内(6000円/月)",
+   "renovation": true,
+   "renoNote": "2027年2月完了予定 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床 その他:内装その他",
+   "landRights": "owned",
+   "builder": "小田急建設(株)",
+   "balconyM2": 16.05,
+   "access": [
+    "北総線「大町」歩5分",
+    "京成松戸線「くぬぎ山」歩9分"
+   ]
+  },
+  "area": "matsudo",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    1990
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "20939251": {
+  "detail": {
+   "mgmtFee": 15180,
+   "repairFund": 17690,
+   "totalUnits": 38,
+   "floor": 1,
+   "bldgFloors": 4,
+   "structure": "RC",
+   "facing": "南",
+   "parking": "none",
+   "parkingFee": null,
+   "parkingText": "無",
+   "renovation": true,
+   "renoNote": "2026年7月完了 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床 その他:内装その他",
+   "landRights": "owned",
+   "builder": "(株)長谷工コーポレーション",
+   "balconyM2": 10.45,
+   "access": [
+    "JR常磐線「新松戸」歩14分",
+    "JR武蔵野線「新松戸」歩14分",
+    "流鉄流山線「幸谷」歩15分"
+   ]
+  },
+  "area": "matsudo",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    2590
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22139397": {
+  "detail": {
+   "mgmtFee": 11340,
+   "repairFund": 17820,
+   "totalUnits": 35,
+   "floor": 4,
+   "bldgFloors": 6,
+   "structure": "RC",
+   "facing": "南東",
+   "parking": "onsite",
+   "parkingFee": 11000,
+   "parkingText": "敷地内(1万1000円/月)",
+   "renovation": true,
+   "renoNote": "2026年12月完了 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床 その他:内装その他",
+   "landRights": "owned",
+   "builder": "駿河建設(株)",
+   "balconyM2": 9.85,
+   "access": [
+    "東武野田線「六実」歩13分"
+   ]
+  },
+  "area": "matsudo",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    2790
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22359584": {
+  "detail": {
+   "mgmtFee": 12600,
+   "repairFund": 13820,
+   "totalUnits": 80,
+   "floor": 4,
+   "bldgFloors": 10,
+   "structure": "SRC",
+   "facing": "南西",
+   "parking": "onsite",
+   "parkingFee": 7000,
+   "parkingText": "敷地内(7000円/月)",
+   "renovation": true,
+   "renoNote": "2027年2月完了予定 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床",
+   "landRights": "owned",
+   "builder": "清水建設(株)",
+   "balconyM2": 12.05,
+   "access": [
+    "JR武蔵野線「新松戸」歩10分",
+    "JR常磐線「新松戸」歩10分"
+   ]
+  },
+  "area": "matsudo",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    2990
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22126310": {
+  "detail": {
+   "mgmtFee": 20010,
+   "repairFund": 20650,
+   "totalUnits": 20,
+   "floor": 3,
+   "bldgFloors": 6,
+   "structure": "RC",
+   "facing": "西",
+   "parking": "full",
+   "parkingFee": null,
+   "parkingText": "空無",
+   "renovation": true,
+   "renoNote": "2027年1月完了予定 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床 その他:内装その他",
+   "landRights": "owned",
+   "builder": "石黒建設(株)",
+   "balconyM2": 5.74,
+   "access": [
+    "JR常磐線「松戸」歩15分",
+    "京成松戸線「上本郷」歩13分",
+    "JR常磐線「松戸」歩15分"
+   ]
+  },
+  "area": "matsudo",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    3290
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "21855749": {
+  "detail": {
+   "mgmtFee": 10850,
+   "repairFund": 18040,
+   "totalUnits": 48,
+   "floor": 14,
+   "bldgFloors": 15,
+   "structure": "RC",
+   "facing": "南東",
+   "parking": "onsite",
+   "parkingFee": 3500,
+   "parkingText": "敷地内(3500円~8000円/月)",
+   "renovation": true,
+   "renoNote": "2026年9月完了 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床・全室 その他:ハウスクリーニング他",
+   "landRights": "owned",
+   "builder": null,
+   "balconyM2": 7.56,
+   "access": [
+    "京成千葉線「西登戸」歩6分",
+    "JR総武線快速「千葉」歩14分",
+    "JR京葉線「千葉みなと」歩14分"
+   ]
+  },
+  "area": "chibachuo",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    4399
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22364362": {
+  "detail": {
+   "mgmtFee": 13100,
+   "repairFund": 15480,
+   "totalUnits": 122,
+   "floor": 7,
+   "bldgFloors": 12,
+   "structure": "SRC",
+   "facing": "南",
+   "parking": "unknown",
+   "parkingFee": null,
+   "parkingText": "-",
+   "renovation": true,
+   "renoNote": "2026年5月完了 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床・全室",
+   "landRights": "owned",
+   "builder": null,
+   "balconyM2": 11.13,
+   "access": [
+    "東武伊勢崎線「梅島」歩12分",
+    "東武伊勢崎線「五反野」歩15分",
+    "つくばエクスプレス「青井」歩23分"
+   ]
+  },
+  "area": "adachi",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    5380
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "21030308": {
+  "detail": {
+   "mgmtFee": 12500,
+   "repairFund": 11500,
+   "totalUnits": 277,
+   "floor": 4,
+   "bldgFloors": 15,
+   "structure": "RC",
+   "facing": "南東",
+   "parking": "unknown",
+   "parkingFee": null,
+   "parkingText": "-",
+   "renovation": false,
+   "renoNote": null,
+   "landRights": "owned",
+   "builder": "(株)長谷工コーポレーション",
+   "balconyM2": 12.8,
+   "access": [
+    "東京メトロ南北線「王子神谷」歩14分",
+    "東京メトロ南北線「志茂」歩22分",
+    "JR京浜東北線「東十条」歩26分"
+   ]
+  },
+  "area": "adachi",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    5780
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "21895462": {
+  "detail": {
+   "mgmtFee": 12950,
+   "repairFund": 27100,
+   "totalUnits": 96,
+   "floor": 5,
+   "bldgFloors": 12,
+   "structure": "RC",
+   "facing": "南東",
+   "parking": "unknown",
+   "parkingFee": null,
+   "parkingText": "-",
+   "renovation": true,
+   "renoNote": "2026年11月完了 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床・全室",
+   "landRights": "owned",
+   "builder": "株式会社大京アステージ",
+   "balconyM2": 9.67,
+   "access": [
+    "東京メトロ南北線「王子神谷」歩13分",
+    "東京メトロ南北線「志茂」歩21分",
+    "JR京浜東北線「東十条」歩25分"
+   ]
+  },
+  "area": "adachi",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    6999
+   ]
+  ],
+  "lastSeen": "2026-12-16"
+ },
+ "22428467": {
+  "detail": {
+   "mgmtFee": 9917,
+   "repairFund": 19090,
+   "totalUnits": 279,
+   "floor": 2,
+   "bldgFloors": 19,
+   "structure": "RC",
+   "facing": "南",
+   "parking": "unknown",
+   "parkingFee": null,
+   "parkingText": "-",
+   "renovation": true,
+   "renoNote": "2027年3月完了予定 水回り設備交換:キッチン・浴室・トイレ 内装リフォーム:壁・床 その他:キッチン・浴室・洗面",
+   "landRights": "owned",
+   "builder": null,
+   "balconyM2": 14.0,
+   "access": [
+    "東武伊勢崎線「竹ノ塚」歩15分",
+    "東武伊勢崎線「西新井」歩17分",
+    "東武大師線「大師前」歩17分"
+   ]
+  },
+  "area": "adachi",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "priceHistory": [
+   [
+    "2026-12-16",
+    7598
    ]
   ],
   "lastSeen": "2026-12-16"

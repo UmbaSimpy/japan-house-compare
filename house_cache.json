@@ -19212,7 +19212,7 @@
   "seeded": true,
   "lastSeen": "2026-12-16",
   "card": {
-   "price": 3299,
+   "price": 3199,
    "areaM2": 102.26,
    "landM2": 110.81,
    "builtYear": 2011,
@@ -31205,55 +31205,6 @@
    "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F632%2F22013632%2F22013632_0033.jpg&w=192&h=144"
   }
  },
- "22018191": {
-  "detail": {
-   "price": 3280,
-   "address": "千葉県松戸市東平賀",
-   "layout": "4LDK",
-   "areaM2": 105.7,
-   "landM2": 121.01,
-   "age": 28,
-   "builtYear": 1998,
-   "station": "北小金",
-   "line": "ＪＲ常磐線",
-   "walk": 6,
-   "structure": "Wood",
-   "floors": "2F",
-   "parking": 0,
-   "renovation": false,
-   "landRights": "owned",
-   "cityGas": true,
-   "suumoUrl": "https://suumo.jp/chukoikkodate/chiba/sc_matsudo/nc_22018191/",
-   "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F191%2F22018191%2F22018191_0013.jpg&w=96&h=72",
-   "roadM": 5.0,
-   "roads": 3,
-   "frontM": null,
-   "privateRoad": false,
-   "bcr": 70,
-   "far": 200,
-   "zoning": "1種住居",
-   "energyStars": null,
-   "insulation": null,
-   "utilityYen": null,
-   "feat": [
-    "corner"
-   ],
-   "covered": false,
-   "fibre": false
-  },
-  "area": "matsudo",
-  "firstSeen": "2026-10-25",
-  "seeded": false,
-  "lastSeen": "2026-12-16",
-  "card": {
-   "price": 3280,
-   "areaM2": 105.7,
-   "landM2": 121.01,
-   "builtYear": 1998,
-   "url": "https://suumo.jp/chukoikkodate/chiba/sc_matsudo/nc_22018191/",
-   "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F191%2F22018191%2F22018191_0015.jpg&w=192&h=144"
-  }
- },
  "21809947": {
   "detail": {
    "price": 5480,
@@ -42453,56 +42404,6 @@
    "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F901%2F21938901%2F21938901_0069.jpg&w=192&h=144"
   }
  },
- "20273754": {
-  "detail": {
-   "price": 2899,
-   "address": "千葉県船橋市上山町３",
-   "layout": "3LDK",
-   "areaM2": 105.16,
-   "landM2": 156.65,
-   "age": 25,
-   "builtYear": 2001,
-   "station": "馬込沢",
-   "line": "東武野田線",
-   "walk": 14,
-   "structure": "Wood",
-   "floors": "2F",
-   "parking": 1,
-   "renovation": false,
-   "landRights": "owned",
-   "cityGas": true,
-   "suumoUrl": "https://suumo.jp/chukoikkodate/chiba/sc_funabashi/nc_20273754/",
-   "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F754%2F20273754%2F20273754_0055.jpg&w=452&h=339",
-   "roadM": 4.0,
-   "roads": 1,
-   "frontM": null,
-   "privateRoad": false,
-   "bcr": null,
-   "far": null,
-   "zoning": "1種低層",
-   "energyStars": null,
-   "insulation": null,
-   "utilityYen": null,
-   "feat": [
-    "rectLot",
-    "quiet"
-   ],
-   "covered": false,
-   "fibre": false
-  },
-  "area": "funabashi",
-  "firstSeen": "2026-11-18",
-  "seeded": false,
-  "lastSeen": "2026-12-16",
-  "card": {
-   "price": 2899,
-   "areaM2": 105.16,
-   "landM2": 156.65,
-   "builtYear": 2001,
-   "url": "https://suumo.jp/chukoikkodate/chiba/sc_funabashi/nc_20273754/",
-   "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F754%2F20273754%2F20273754_0055.jpg&w=192&h=144"
-  }
- },
  "20851137": {
   "detail": {
    "price": 2899,
@@ -45637,63 +45538,6 @@
    "builtYear": 2011,
    "url": "https://suumo.jp/chukoikkodate/tokyo/sc_adachi/nc_21030815/",
    "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F815%2F21030815%2F21030815_0001.jpg&w=192&h=144"
-  }
- },
- "22231349": {
-  "detail": {
-   "price": 17000,
-   "address": "東京都足立区南花畑１",
-   "layout": "4LLDDKK",
-   "areaM2": 173.89,
-   "landM2": 350.0,
-   "age": 10,
-   "builtYear": 2016,
-   "station": "六町",
-   "line": "つくばエクスプレス",
-   "walk": 8,
-   "structure": "Wood",
-   "floors": "2F",
-   "parking": 3,
-   "renovation": false,
-   "landRights": "owned",
-   "cityGas": true,
-   "suumoUrl": "https://suumo.jp/chukoikkodate/tokyo/sc_adachi/nc_22231349/",
-   "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F349%2F22231349%2F22231349_0002.jpg&w=452&h=339",
-   "roadM": 7.7,
-   "roads": 2,
-   "frontM": 18.2,
-   "privateRoad": false,
-   "bcr": 50,
-   "far": 150,
-   "zoning": "1種低層",
-   "energyStars": null,
-   "insulation": null,
-   "utilityYen": null,
-   "feat": [
-    "solar",
-    "inspCert",
-    "doubleGlaze",
-    "allElectric",
-    "flatLand",
-    "road6",
-    "southGarden",
-    "garden",
-    "quiet"
-   ],
-   "covered": false,
-   "fibre": false
-  },
-  "area": "adachi",
-  "firstSeen": "2026-11-24",
-  "seeded": false,
-  "lastSeen": "2026-12-16",
-  "card": {
-   "price": 17000,
-   "areaM2": 173.89,
-   "landM2": 350.0,
-   "builtYear": 2016,
-   "url": "https://suumo.jp/chukoikkodate/tokyo/sc_adachi/nc_22231349/",
-   "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F349%2F22231349%2F22231349_0002.jpg&w=192&h=144"
   }
  },
  "20936282": {
@@ -50698,59 +50542,6 @@
    "builtYear": 2002,
    "url": "https://suumo.jp/chukoikkodate/chiba/sc_chibashimidori/nc_21704890/",
    "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F890%2F21704890%2F21704890_0292.jpg&w=192&h=144"
-  }
- },
- "22318880": {
-  "detail": {
-   "price": 2480,
-   "address": "千葉県千葉市緑区あすみが丘９",
-   "layout": "4LDK",
-   "areaM2": 109.58,
-   "landM2": 150.05,
-   "age": 27,
-   "builtYear": 1999,
-   "station": "–",
-   "line": "–",
-   "walk": 99,
-   "structure": "Wood",
-   "floors": "2F",
-   "parking": 2,
-   "renovation": false,
-   "landRights": "owned",
-   "cityGas": true,
-   "suumoUrl": "https://suumo.jp/chukoikkodate/chiba/sc_chibashimidori/nc_22318880/",
-   "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F880%2F22318880%2F22318880_0001.jpg&w=452&h=339",
-   "roadM": 6.0,
-   "roads": 1,
-   "frontM": null,
-   "privateRoad": false,
-   "bcr": 50,
-   "far": 100,
-   "zoning": "1種低層",
-   "energyStars": null,
-   "insulation": null,
-   "utilityYen": null,
-   "feat": [
-    "park2",
-    "rectLot",
-    "road6",
-    "southGarden",
-    "quiet"
-   ],
-   "covered": false,
-   "fibre": false
-  },
-  "area": "midori",
-  "firstSeen": "2026-12-03",
-  "seeded": false,
-  "lastSeen": "2026-12-16",
-  "card": {
-   "price": 2480,
-   "areaM2": 109.58,
-   "landM2": 150.05,
-   "builtYear": 1999,
-   "url": "https://suumo.jp/chukoikkodate/chiba/sc_chibashimidori/nc_22318880/",
-   "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F880%2F22318880%2F22318880_0001.jpg&w=192&h=144"
   }
  },
  "21228367": {
@@ -63150,53 +62941,6 @@
    "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F363%2F22418363%2F22418363_0003.jpg&w=192&h=144"
   }
  },
- "20518620": {
-  "detail": {
-   "price": 3730,
-   "address": "千葉県船橋市前原東５",
-   "layout": "2LDK",
-   "areaM2": 158.32,
-   "landM2": 112.66,
-   "age": 29,
-   "builtYear": 1997,
-   "station": "前原",
-   "line": "京成松戸線",
-   "walk": 14,
-   "structure": "RC",
-   "floors": "1F",
-   "parking": 0,
-   "renovation": false,
-   "landRights": "owned",
-   "cityGas": true,
-   "suumoUrl": "https://suumo.jp/chukoikkodate/chiba/sc_funabashi/nc_20518620/",
-   "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F620%2F20518620%2F20518620_0045.jpg&w=452&h=339",
-   "roadM": 4.0,
-   "roads": 1,
-   "frontM": 9.3,
-   "privateRoad": false,
-   "bcr": null,
-   "far": null,
-   "zoning": "1種中高",
-   "energyStars": null,
-   "insulation": null,
-   "utilityYen": null,
-   "feat": [],
-   "covered": false,
-   "fibre": false
-  },
-  "area": "funabashi",
-  "firstSeen": "2026-12-14",
-  "seeded": false,
-  "lastSeen": "2026-12-16",
-  "card": {
-   "price": 3730,
-   "areaM2": 158.32,
-   "landM2": 112.66,
-   "builtYear": 1997,
-   "url": "https://suumo.jp/chukoikkodate/chiba/sc_funabashi/nc_20518620/",
-   "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F620%2F20518620%2F20518620_0045.jpg&w=192&h=144"
-  }
- },
  "22415224": {
   "detail": {
    "price": 5280,
@@ -64895,6 +64639,58 @@
    "builtYear": 2024,
    "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_kawasakishikawasaki/nc_21398906/",
    "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F906%2F21398906%2F21398906_0001.jpg&w=192&h=144"
+  }
+ },
+ "22278620": {
+  "detail": {
+   "price": 5480,
+   "address": "東京都足立区中央本町１",
+   "layout": "6LDK",
+   "areaM2": 199.07,
+   "landM2": 89.33,
+   "age": 38,
+   "builtYear": 1988,
+   "station": "梅島",
+   "line": "東武伊勢崎線",
+   "walk": 15,
+   "structure": "Steel",
+   "floors": "4F",
+   "parking": 0,
+   "renovation": false,
+   "landRights": "owned",
+   "cityGas": true,
+   "suumoUrl": "https://suumo.jp/chukoikkodate/tokyo/sc_adachi/nc_22278620/",
+   "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F620%2F22278620%2F22278620_0008.jpg&w=452&h=339",
+   "roadM": 10.0,
+   "roads": 1,
+   "frontM": null,
+   "privateRoad": false,
+   "bcr": 80,
+   "far": 300,
+   "zoning": "近隣商業",
+   "energyStars": null,
+   "insulation": null,
+   "utilityYen": null,
+   "feat": [
+    "groundSurvey",
+    "rectLot",
+    "flatLand",
+    "road6"
+   ],
+   "covered": false,
+   "fibre": false
+  },
+  "area": "adachi",
+  "firstSeen": "2026-12-16",
+  "seeded": false,
+  "lastSeen": "2026-12-16",
+  "card": {
+   "price": 5480,
+   "areaM2": 199.07,
+   "landM2": 89.33,
+   "builtYear": 1988,
+   "url": "https://suumo.jp/chukoikkodate/tokyo/sc_adachi/nc_22278620/",
+   "img": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F620%2F22278620%2F22278620_0008.jpg&w=192&h=144"
   }
  }
 }
