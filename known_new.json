@@ -55,20 +55,6 @@
   "phase": "第3期1次",
   "stock": null
  },
- "funabashi:b:船橋市夏見3:6": {
-  "priceMin": 3900,
-  "priceMax": 3900,
-  "units": 1,
-  "phase": null,
-  "stock": 1
- },
- "67735724": {
-  "priceMin": 4498,
-  "priceMax": 6978,
-  "units": 8,
-  "phase": "第2期1次",
-  "stock": 8
- },
  "67728023": {
   "priceMin": 4548,
   "priceMax": 6908,
@@ -83,12 +69,12 @@
   "phase": "第2期3次",
   "stock": null
  },
- "67729219": {
-  "priceMin": 4498,
-  "priceMax": 8998,
-  "units": 15,
-  "phase": "先着順",
-  "stock": 15
+ "funabashi:b:船橋市夏見3:6": {
+  "priceMin": 3900,
+  "priceMax": 3900,
+  "units": 1,
+  "phase": null,
+  "stock": 1
  },
  "mihama:b:千葉県千葉市美浜区若葉3:38": {
   "priceMin": 6250,
@@ -125,6 +111,13 @@
   "phase": "第4期",
   "stock": 9
  },
+ "67735724": {
+  "priceMin": 4498,
+  "priceMax": 6978,
+  "units": 8,
+  "phase": "第2期1次",
+  "stock": 8
+ },
  "67735100": {
   "priceMin": null,
   "priceMax": null,
@@ -152,6 +145,13 @@
   "units": 1,
   "phase": null,
   "stock": 1
+ },
+ "67729219": {
+  "priceMin": 4498,
+  "priceMax": 8998,
+  "units": 15,
+  "phase": "先着順",
+  "stock": 15
  },
  "arakawa:b:荒川区西日暮里3:7": {
   "priceMin": 12300,
@@ -244,6 +244,13 @@
   "phase": null,
   "stock": null
  },
+ "67725532": {
+  "priceMin": 8800,
+  "priceMax": 13200,
+  "units": 17,
+  "phase": "先着順",
+  "stock": 17
+ },
  "67734870": {
   "priceMin": 9398,
   "priceMax": 11098,
@@ -300,12 +307,12 @@
   "phase": "第1期2次",
   "stock": null
  },
- "67725532": {
-  "priceMin": 8800,
-  "priceMax": 13200,
-  "units": 17,
+ "67725752": {
+  "priceMin": 7400,
+  "priceMax": 14000,
+  "units": 22,
   "phase": "先着順",
-  "stock": 17
+  "stock": 22
  },
  "67735123": {
   "priceMin": null,
@@ -348,20 +355,6 @@
   "units": null,
   "phase": null,
   "stock": null
- },
- "67725752": {
-  "priceMin": 7400,
-  "priceMax": 14000,
-  "units": 22,
-  "phase": "先着順",
-  "stock": 22
- },
- "67733751": {
-  "priceMin": 4578,
-  "priceMax": 7138,
-  "units": 14,
-  "phase": "先着順",
-  "stock": 14
  },
  "chibachuo:エクセレントシテイ蘇我ステーシヨンマークス": {
   "priceMin": 3698,
@@ -419,6 +412,13 @@
   "phase": null,
   "stock": 1
  },
+ "67733751": {
+  "priceMin": 4578,
+  "priceMax": 7138,
+  "units": 14,
+  "phase": "先着順",
+  "stock": 14
+ },
  "67733316": {
   "priceMin": null,
   "priceMax": null,
@@ -440,19 +440,19 @@
   "phase": "先着順",
   "stock": 5
  },
- "67734208": {
-  "priceMin": 4398,
-  "priceMax": 7098,
-  "units": null,
-  "phase": "第2期1次",
-  "stock": null
- },
  "kawasaki:b:神奈川県川崎市川崎区榎町 交通 JR東海道本線/川崎 徒歩12:14": {
   "priceMin": 8580,
   "priceMax": 8580,
   "units": 1,
   "phase": null,
   "stock": 1
+ },
+ "67734208": {
+  "priceMin": 4398,
+  "priceMax": 7098,
+  "units": null,
+  "phase": "第2期1次",
+  "stock": null
  },
  "67735389": {
   "priceMin": 4890,
