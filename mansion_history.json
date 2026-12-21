@@ -5081,5 +5081,73 @@
         "medianPpm": 70.8
       }
     }
+  },
+  {
+    "date": "2026-12-21",
+    "count": 1381,
+    "avgPrice": 4559,
+    "medianPpm": 46.3,
+    "areas": {
+      "mihama": {
+        "count": 362,
+        "avgPrice": 4442,
+        "medianPpm": 54.0
+      },
+      "chibant": {
+        "count": 166,
+        "avgPrice": 2475,
+        "medianPpm": 25.9
+      },
+      "midori": {
+        "count": 63,
+        "avgPrice": 2099,
+        "medianPpm": 26.1
+      },
+      "narashino": {
+        "count": 190,
+        "avgPrice": 3442,
+        "medianPpm": 39.4
+      },
+      "urayasu": {
+        "count": 85,
+        "avgPrice": 7607,
+        "medianPpm": 74.9
+      },
+      "funabashi": {
+        "count": 132,
+        "avgPrice": 4186,
+        "medianPpm": 37.8
+      },
+      "ichikawa": {
+        "count": 63,
+        "avgPrice": 5989,
+        "medianPpm": 59.4
+      },
+      "arakawa": {
+        "count": 37,
+        "avgPrice": 8746,
+        "medianPpm": 87.3
+      },
+      "matsudo": {
+        "count": 67,
+        "avgPrice": 3215,
+        "medianPpm": 33.1
+      },
+      "chibachuo": {
+        "count": 63,
+        "avgPrice": 4024,
+        "medianPpm": 48.1
+      },
+      "adachi": {
+        "count": 103,
+        "avgPrice": 7697,
+        "medianPpm": 81.1
+      },
+      "kawasaki": {
+        "count": 50,
+        "avgPrice": 6590,
+        "medianPpm": 70.8
+      }
+    }
   }
 ]

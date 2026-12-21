@@ -83,6 +83,13 @@
   "phase": "第2期1次",
   "stock": 3
  },
+ "67729827": {
+  "priceMin": 4100,
+  "priceMax": 6290,
+  "units": 30,
+  "phase": "先着順",
+  "stock": 30
+ },
  "67728905": {
   "priceMin": 5960,
   "priceMax": 19620,
@@ -110,13 +117,6 @@
   "units": null,
   "phase": "第1期1次",
   "stock": null
- },
- "67729827": {
-  "priceMin": 4100,
-  "priceMax": 6290,
-  "units": 30,
-  "phase": "先着順",
-  "stock": 30
  },
  "funabashi:b:船橋市夏見3:6": {
   "priceMin": 3900,
@@ -432,13 +432,6 @@
   "units": 5,
   "phase": "先着順",
   "stock": 5
- },
- "adachi:b:東京都足立区綾瀬5:9": {
-  "priceMin": 6780,
-  "priceMax": 6780,
-  "units": 1,
-  "phase": null,
-  "stock": 1
  },
  "67733751": {
   "priceMin": 4578,
