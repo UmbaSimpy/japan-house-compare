@@ -48,6 +48,13 @@
   "phase": null,
   "stock": 4
  },
+ "67729827": {
+  "priceMin": 4100,
+  "priceMax": 6290,
+  "units": 30,
+  "phase": "先着順",
+  "stock": 30
+ },
  "67728023": {
   "priceMin": 4548,
   "priceMax": 6908,
@@ -61,13 +68,6 @@
   "units": null,
   "phase": "第2期3次",
   "stock": null
- },
- "67729827": {
-  "priceMin": 4100,
-  "priceMax": 6290,
-  "units": 30,
-  "phase": "先着順",
-  "stock": 30
  },
  "67733483": {
   "priceMin": 7480,
@@ -160,6 +160,13 @@
   "phase": "第2期3次",
   "stock": 3
  },
+ "67734369": {
+  "priceMin": null,
+  "priceMax": null,
+  "units": null,
+  "phase": "第1期",
+  "stock": null
+ },
  "67725486": {
   "priceMin": 4998,
   "priceMax": 13998,
@@ -201,13 +208,6 @@
   "units": 5,
   "phase": "第2期1次",
   "stock": 5
- },
- "67734369": {
-  "priceMin": null,
-  "priceMax": null,
-  "units": null,
-  "phase": "第1期",
-  "stock": null
  },
  "67727525": {
   "priceMin": null,
