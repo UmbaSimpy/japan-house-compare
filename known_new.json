@@ -66,7 +66,7 @@
   "priceMin": 6148,
   "priceMax": 7808,
   "units": null,
-  "phase": "第2期3次",
+  "phase": "第3期1次",
   "stock": null
  },
  "67733483": {
@@ -139,13 +139,6 @@
   "phase": null,
   "stock": 1
  },
- "67723770": {
-  "priceMin": 4890,
-  "priceMax": 5690,
-  "units": 12,
-  "phase": "先着順",
-  "stock": 12
- },
  "67734368": {
   "priceMin": null,
   "priceMax": null,
@@ -159,6 +152,13 @@
   "units": 3,
   "phase": "第2期3次",
   "stock": 3
+ },
+ "67723770": {
+  "priceMin": 4890,
+  "priceMax": 5690,
+  "units": 12,
+  "phase": "先着順",
+  "stock": 12
  },
  "67734369": {
   "priceMin": null,
