@@ -90,13 +90,6 @@
   "phase": "第4期",
   "stock": 9
  },
- "67728905": {
-  "priceMin": 4340,
-  "priceMax": 10980,
-  "units": 6,
-  "phase": "先着順",
-  "stock": 6
- },
  "67730383": {
   "priceMin": 4198,
   "priceMax": 4198,
@@ -131,6 +124,13 @@
   "units": 8,
   "phase": "第2期1次",
   "stock": 8
+ },
+ "67728905": {
+  "priceMin": 4340,
+  "priceMax": 10980,
+  "units": 6,
+  "phase": "先着順",
+  "stock": 6
  },
  "arakawa:b:荒川区西日暮里3:7": {
   "priceMin": 12300,
