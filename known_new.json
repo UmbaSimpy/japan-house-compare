@@ -244,13 +244,6 @@
   "phase": null,
   "stock": null
  },
- "67734877": {
-  "priceMin": 6390,
-  "priceMax": 7190,
-  "units": 7,
-  "phase": "第1期3次",
-  "stock": 7
- },
  "67734870": {
   "priceMin": 9398,
   "priceMax": 11098,
@@ -261,16 +254,9 @@
  "67725532": {
   "priceMin": 8800,
   "priceMax": 13200,
-  "units": 18,
+  "units": 17,
   "phase": "先着順",
-  "stock": 18
- },
- "67735763": {
-  "priceMin": 6498,
-  "priceMax": 8598,
-  "units": 3,
-  "phase": "第2期1次",
-  "stock": 3
+  "stock": 17
  },
  "67733954": {
   "priceMin": 7998,
@@ -278,6 +264,13 @@
   "units": 6,
   "phase": "第1期5次",
   "stock": 6
+ },
+ "67734877": {
+  "priceMin": 6390,
+  "priceMax": 7190,
+  "units": 7,
+  "phase": "第1期3次",
+  "stock": 7
  },
  "67736149": {
   "priceMin": 4098,
@@ -321,6 +314,13 @@
   "phase": "第1期3次",
   "stock": null
  },
+ "67735763": {
+  "priceMin": 6498,
+  "priceMax": 8598,
+  "units": 3,
+  "phase": "第2期1次",
+  "stock": 3
+ },
  "67732379": {
   "priceMin": 5858,
   "priceMax": 11980,
@@ -349,13 +349,6 @@
   "phase": "第1期3次",
   "stock": null
  },
- "adachi:b:東京都足立区梅田2:8": {
-  "priceMin": 6060,
-  "priceMax": 6060,
-  "units": 1,
-  "phase": null,
-  "stock": 1
- },
  "chibachuo:エクセレントシテイ蘇我ステーシヨンマークス": {
   "priceMin": 3698,
   "priceMax": 3698,
@@ -383,6 +376,13 @@
   "units": 7,
   "phase": "先着順",
   "stock": 7
+ },
+ "adachi:b:東京都足立区梅田2:8": {
+  "priceMin": 6060,
+  "priceMax": 6060,
+  "units": 1,
+  "phase": null,
+  "stock": 1
  },
  "67736145": {
   "priceMin": 4898,
