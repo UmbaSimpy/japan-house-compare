@@ -76,6 +76,13 @@
   "phase": "第3期1次",
   "stock": null
  },
+ "67735724": {
+  "priceMin": 4498,
+  "priceMax": 6978,
+  "units": 8,
+  "phase": "第2期1次",
+  "stock": 8
+ },
  "chibachuo:b:千葉市中央区神明町 交通 JR外房線/本千葉 徒歩5:15": {
   "priceMin": 4400,
   "priceMax": 4400,
@@ -89,13 +96,6 @@
   "units": 9,
   "phase": "第4期",
   "stock": 9
- },
- "67735724": {
-  "priceMin": 4498,
-  "priceMax": 6978,
-  "units": 8,
-  "phase": "第2期1次",
-  "stock": 8
  },
  "67730383": {
   "priceMin": 4198,
@@ -111,6 +111,13 @@
   "phase": "第1期1次",
   "stock": null
  },
+ "67731943": {
+  "priceMin": 5898,
+  "priceMax": 7298,
+  "units": 17,
+  "phase": "第3期10次",
+  "stock": 17
+ },
  "arakawa:b:東京都荒川区西日暮里1:13": {
   "priceMin": 13730,
   "priceMax": 13730,
@@ -124,13 +131,6 @@
   "units": 14,
   "phase": "先着順",
   "stock": 14
- },
- "67731943": {
-  "priceMin": 5898,
-  "priceMax": 7298,
-  "units": 17,
-  "phase": "第3期10次",
-  "stock": 17
  },
  "67728905": {
   "priceMin": 4340,
@@ -258,6 +258,13 @@
   "phase": "先着順",
   "stock": 17
  },
+ "67732364": {
+  "priceMin": 3690,
+  "priceMax": 5490,
+  "units": 4,
+  "phase": "第1期2次",
+  "stock": 4
+ },
  "67733954": {
   "priceMin": 7998,
   "priceMax": 9898,
@@ -285,13 +292,6 @@
   "units": 26,
   "phase": "先着順",
   "stock": 26
- },
- "67732364": {
-  "priceMin": 3690,
-  "priceMax": 5490,
-  "units": 4,
-  "phase": "第1期2次",
-  "stock": 4
  },
  "67737352": {
   "priceMin": null,
@@ -384,6 +384,13 @@
   "phase": null,
   "stock": 1
  },
+ "67733309": {
+  "priceMin": 7498,
+  "priceMax": 7498,
+  "units": null,
+  "phase": "第2期6次",
+  "stock": null
+ },
  "67736145": {
   "priceMin": 4898,
   "priceMax": 9598,
@@ -397,13 +404,6 @@
   "units": 12,
   "phase": "先着順",
   "stock": 12
- },
- "67733309": {
-  "priceMin": 7498,
-  "priceMax": 7498,
-  "units": null,
-  "phase": "第2期6次",
-  "stock": null
  },
  "67732363": {
   "priceMin": 3990,
