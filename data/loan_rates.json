@@ -72,7 +72,8 @@
    "asof": "2027-01",
    "src": "https://www.rakuten-bank.co.jp/home-loan/rate/",
    "mode": "auto",
-   "status": "ok"
+   "status": "stale",
+   "msg": "HTTP Error 403: Forbidden"
   },
   "sony": {
    "v": 2.097,
