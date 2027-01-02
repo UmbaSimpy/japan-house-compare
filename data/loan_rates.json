@@ -1,19 +1,19 @@
 {
- "month": "2026-12",
- "checked": "2026-12-02",
+ "month": "2027-01",
+ "checked": "2027-01-02",
  "presets": {
   "v_np": 1.775,
   "v_low": 1.25,
-  "v_net": 1.747,
-  "f10": 3.6,
+  "v_net": 1.982,
+  "f10": 3.41,
   "flat35": 3.85
  },
  "banks": {
   "mufg": {
    "v": 1.445,
-   "f10": 3.59,
-   "full": "4.04–4.23",
-   "asof": "2026-12",
+   "f10": 3.43,
+   "full": "3.92–4.12",
+   "asof": "2027-01",
    "src": "https://www.bk.mufg.jp/kariru/jutaku/yuuguu/index.html",
    "mode": "auto",
    "status": "ok"
@@ -21,7 +21,7 @@
   "smbc": {
    "v": 1.775,
    "f10": 4.35,
-   "asof": "2026-12",
+   "asof": "2027-01",
    "src": "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
    "mode": "auto",
    "status": "ok"
@@ -38,54 +38,53 @@
   "chiba": {
    "v": 1.5,
    "f10": 3.41,
-   "asof": "2026-12",
+   "asof": "2027-01",
    "src": "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_new",
    "mode": "auto",
    "status": "ok"
   },
   "yokohama": {
    "v": 1.295,
-   "asof": "2026-12",
+   "asof": "2027-01",
    "src": "https://www.boy.co.jp/kojin/jutaku-loan/kariire/kinri/hendo.html",
    "mode": "auto",
    "status": "ok"
   },
   "paypay": {
-   "v": 1.63,
-   "f10": 3.62,
-   "asof": "2026-12",
+   "v": 1.98,
+   "f10": 3.32,
+   "asof": "2027-01",
    "src": "https://www.paypay-bank.co.jp/mortgage/",
    "mode": "auto",
    "status": "ok"
   },
   "jibun": {
    "v": 1.734,
-   "f10": 3.31,
-   "asof": "2026-12",
+   "f10": 3.17,
+   "asof": "2027-01",
    "src": "https://www.jibunbank.co.jp/products/homeloan/rate/",
    "mode": "auto",
    "status": "ok"
   },
   "rakuten": {
-   "v": 1.747,
-   "f10": 4.074,
-   "asof": "2026-10",
+   "v": 1.982,
+   "f10": 3.745,
+   "asof": "2027-01",
    "src": "https://www.rakuten-bank.co.jp/home-loan/rate/",
    "mode": "auto",
-   "status": "stale",
-   "msg": "HTTP Error 403: Forbidden"
+   "status": "ok"
   },
   "sony": {
-   "v": 1.847,
-   "asof": "2026-12",
+   "v": 2.097,
+   "asof": "2027-01",
    "src": "https://sonybank.jp/rate/hl02.html",
    "mode": "auto",
    "status": "ok"
   },
   "docomo": {
-   "v": 2.0,
-   "f10": 2.969,
-   "asof": "2026-12",
+   "v": 2.25,
+   "f10": 3.07,
+   "asof": "2027-01",
    "src": "https://www.netbk.co.jp/contents/lineup/home-loan/",
    "mode": "auto",
    "status": "ok"
@@ -99,34 +98,34 @@
   },
   "tokyostar": {
    "v": 2.4,
-   "asof": "2026-12",
+   "asof": "2027-01",
    "src": "https://www.tokyostarbank.co.jp/products/loan/homeloan/homeloan_star/",
    "mode": "auto",
    "status": "ok"
   },
   "aeon": {
-   "v": 1.04,
-   "f10": 3.73,
-   "asof": "2026-10",
-   "checked": "2026-10-13",
+   "v": 1.6,
+   "f10": 3.4,
+   "asof": "2027-01",
+   "checked": "2027-01-02",
    "src": "https://www.aeonbank.co.jp/housing-loan/",
    "mode": "manual",
    "status": "manual"
   },
   "mizuho": {
    "v": 1.275,
-   "f10": 3.6,
-   "asof": "2026-10",
-   "checked": "2026-10-13",
+   "f10": 3.35,
+   "asof": "2027-01",
+   "checked": "2027-01-02",
    "src": "https://www.mizuhobank.co.jp/retail/products/loan/housing/",
    "mode": "manual",
    "status": "manual"
   },
   "shinsei": {
-   "v": 1.34,
-   "f10": 3.4,
-   "asof": "2026-10",
-   "checked": "2026-10-13",
+   "v": 1.59,
+   "f10": 3.65,
+   "asof": "2027-01",
+   "checked": "2027-01-02",
    "src": "https://www.sbishinseibank.co.jp/retail/housing/",
    "mode": "manual",
    "status": "manual"
